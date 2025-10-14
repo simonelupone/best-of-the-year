@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Best of the year</title>
+    <th:block th:replace="~{fragments/fragments :: style}"></th:block>
+  </head>
+  <body class="bg-gray-50 text-gray-800 dark:text-gray-200 dark:bg-gray-900">
+    <header th:replace="~{fragments/fragments :: header}"></header>
+
+    <main class="mx-auto site-max px-4 py-10">
+      <div class="mb-8 flex items-center justify-center">
+        <h1 class="text-4xl font-bold">
+          Best of by: <span th:text="${name}"></span>
+        </h1>
+      </div>
+
+      <div class="flex mx-auto justify-center">
+        <div>
+          <img
+            src="https://images.unsplash.com/photo-1603190287605-e6ade32fa852?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1740"
+            alt=""
+          />
+        </div>
+      </div>
+
+      <div class="pt-10 text-justify">
+        Lorem, ipsum dolor sit amet consectetur adipisicing elit. Facilis ut at
+        harum temporibus labore nesciunt accusamus, esse voluptate earum
+        laudantium? At eveniet porro asperiores incidunt enim veniam laudantium
+        est ratione iste. Eaque dignissimos eos quam, corporis molestiae at
+        sequi reprehenderit?
+      </div>
+
+      <div class="mt-10">
+        <a
+          href="/"
+          class="inline-block rounded bg-indigo-600 px-4 py-2 text-white"
+          >Refresh</a
+        >
+      </div>
+    </main>
+
+    <th:block th:replace="~{fragments/fragments :: footer}"></th:block>
+  </body>
+</html>
